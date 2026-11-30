@@ -20,6 +20,7 @@ The hyperlinks below (title *italicized*) leads to my reading notes stored on On
 | #  | Title                                                                        | Author                               | Date       |
 |----|------------------------------------------------------------------------------|--------------------------------------|------------|
 | 1  | Ludwig Wittgenstein: The Duty of Genius              | Ray Monk                 | 9.3.2026   |
+| 2  | Inference Engineering              | BaseTen                |11.29.2026   |
 
 <a name="2025-table"></a>
 
