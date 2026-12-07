@@ -11,7 +11,7 @@ The hyperlinks below (title *italicized*) leads to my reading notes stored on On
 ### [2023](#2023-table): 19
 ### [2024](#2024-table): 12
 ### [2025](#2025-table): 11
-### [2026](#2026-table): 1
+### [2026](#2026-table): 3
 
 <a name="2026-table"></a>
 
@@ -21,6 +21,7 @@ The hyperlinks below (title *italicized*) leads to my reading notes stored on On
 |----|------------------------------------------------------------------------------|--------------------------------------|------------|
 | 1  | Ludwig Wittgenstein: The Duty of Genius              | Ray Monk                 | 9.3.2026   |
 | 2  | Inference Engineering              | BaseTen                |11.29.2026   |
+| 3  | Muskism             | Quinn Slobodian and Ben Tarnoff               |12.6.2026   |
 
 <a name="2025-table"></a>
 
